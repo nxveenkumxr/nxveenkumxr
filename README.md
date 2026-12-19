@@ -11,7 +11,7 @@ I'm a passionate Computer Science graduate interested in building responsive web
 - 💼 Interested in Software Development and IT opportunities
 - 📍 Chennai, Tamil Nadu, India
 
-## 🚀 My Top 5 Projects
+## 🚀 My Projects
 
 ### 1. CivicConnect – Government Grievance Management System
 A web-based platform that helps citizens submit grievances and track complaint status.
