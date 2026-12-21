@@ -56,6 +56,9 @@ A responsive personal website showcasing my skills, projects, education and prof
 ### 5. Auspify Internship Projects
 Full Stack internship projects involving E-Commerce, Job Portal and Learning Management System development.
 
+### 6. Personal English AI
+Real-Time Speech-to-Speech English Tutor
+
 **Note:** Internship project details are shared subject to company permission.
 
 ---
